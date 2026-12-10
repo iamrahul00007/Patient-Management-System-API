@@ -32,8 +32,8 @@ A lightweight REST API built with **FastAPI** and **Pydantic v2** for managing p
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/iamrahuldey00007/<your-repo-name>.git
-cd <your-repo-name>
+git clone https://github.com/iamrahuldey00007/<Hospital-Management-System>.git
+cd <Hospital-Management-System>
 ```
 
 ### 2. Create and activate a virtual environment
